@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>正在跳转...</title>
+  <script>
+    if (window.location.hostname.startsWith('www.')) {
+      var newHost = window.location.hostname.substring(4);
+      var newUrl = window.location.protocol + '//' + newHost + window.location.pathname + window.location.search;
+
+      window.location.replace(newUrl);
+    }
+  </script>
+</head>
+<body>
+  <h1>页面正在跳转，请稍候...</h1>
+  <p>如果没有自动跳转，请手动访问 <a href="https://volta-studio.github.io">https://volta-studio.github.io</a></p>
+</body>
+</html>
