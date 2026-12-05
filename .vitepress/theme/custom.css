@@ -1,0 +1,518 @@
+/* =========================================
+   1. 首页 Hero 区域右侧大图 & 平滑背景光晕
+   ========================================= */
+.VPHero .image-src {
+  max-width: 550px !important; 
+  max-height: 550px !important; 
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.VPHero .image,
+.VPHero .image-container {
+  overflow: visible !important;
+  position: relative;
+  z-index: 1;
+}
+
+.VPHero .image-bg {
+  display: block !important;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.2) 0%, transparent 70%) !important;
+  filter: blur(80px) !important; 
+  border-radius: 50% !important;
+  width: 150% !important;
+  height: 150% !important;
+  position: absolute !important;
+  top: -25% !important;
+  left: -25% !important;
+  transform: none !important;
+  z-index: 0 !important;
+}
+
+/* =========================================
+   2. 首页产品矩阵样式
+   ========================================= */
+.custom-products-section {
+  max-width: 1152px;
+  margin: 4rem auto;
+  padding: 0 24px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  border-top: none !important;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--vp-c-text-2);
+  margin-bottom: 3rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  transform: none !important;
+}
+
+.product-card:hover {
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.clickable-card {
+  cursor: pointer;
+}
+
+.product-card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--vp-c-text-1);
+  margin-bottom: 0.5rem;
+}
+
+.product-card p {
+  color: var(--vp-c-text-2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--vp-c-brand-1);
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   3. 平滑滚动与锚点偏移
+   ========================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+#products {
+  scroll-margin-top: 80px; 
+}
+
+/* =========================================
+   4. 数据面板
+   ========================================= */
+.stats-section {
+  max-width: 1152px;
+  margin: 4rem auto;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background-color: var(--vp-c-bg-soft);
+  border-radius: 16px;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: var(--vp-c-text-2);
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   5. 关于我们
+   ========================================= */
+.about-section {
+  max-width: 1152px;
+  margin: 5rem auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  border-top: none !important;
+}
+
+.about-content p {
+  color: var(--vp-c-text-2);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.btn-brand {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: var(--vp-c-brand-1);
+  color: white !important;
+  text-decoration: none !important;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+.btn-brand:hover {
+  opacity: 0.8;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.placeholder-img {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, var(--vp-c-bg-soft), var(--vp-c-divider));
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--vp-c-text-2);
+  border: 1px dashed var(--vp-c-border);
+}
+
+/* =========================================
+   6. 最新公告
+   ========================================= */
+.news-section {
+  max-width: 1152px;
+  margin: 5rem auto;
+  padding: 0 24px;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.news-item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem;
+  background-color: var(--vp-c-bg-soft);
+  border-radius: 8px;
+  text-decoration: none !important;
+  transition: background-color 0.3s;
+}
+
+.news-item:hover {
+  background-color: var(--vp-c-default-soft);
+}
+
+.news-date {
+  color: var(--vp-c-brand-1);
+  font-weight: bold;
+  min-width: 100px;
+}
+
+.news-title {
+  color: var(--vp-c-text-1);
+}
+
+/* =========================================
+   7. 隐藏 ABOUT THIS PAGE 下拉菜单
+   ========================================= */
+.VPDocAsideOutline .content {
+  display: none !important;
+}
+
+/* =========================================
+   8. 图标与暗黑模式适配
+   ========================================= */
+.card-icon {
+  display: flex;
+  align-items: center;
+  height: 48px;          
+  margin-bottom: 0.5rem; 
+}
+
+.card-icon img {
+  height: 100%;
+  width: auto;
+  max-width: 200px; 
+  object-fit: contain;
+}
+
+.icon-light {
+  display: block !important; 
+}
+
+.icon-dark {
+  display: none !important;  
+}
+
+html.dark .icon-light {
+  display: none !important;  
+}
+
+html.dark .icon-dark {
+  display: block !important; 
+}
+
+.card-icon img[src*="voltashell"] {
+  transform: scale(0.75); 
+  transform-origin: left center; 
+}
+
+/* =========================================
+   9. 图片灯箱 (排除 no-zoom)
+   ========================================= */
+.vp-doc img:not(.no-zoom) {
+  cursor: zoom-in;
+}
+
+.vp-doc img.no-zoom {
+  cursor: pointer;
+}
+
+.medium-zoom-overlay {
+  z-index: 99999 !important; 
+  transition: opacity 0.3s ease-out !important; 
+}
+
+.medium-zoom-image--opened {
+  z-index: 100000 !important; 
+  border-radius: 0 !important; 
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.medium-zoom-image {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+/* =========================================
+   10. 弹窗与交互
+   ========================================= */
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.2s ease;
+}
+
+.modal-wrapper {
+  position: relative;
+  display: flex;
+  width: 800px;
+  max-width: 90vw;
+  height: 400px;
+  background-color: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 1.5rem;
+  color: var(--vp-c-text-1);
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  transition: color 0.2s;
+}
+
+.modal-close:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.modal-left {
+  flex: 1;
+  background-color: var(--vp-c-bg-alt);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.modal-logo {
+  max-width: 100%;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+.modal-right {
+  flex: 2;
+  background-color: var(--vp-c-bg);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--vp-c-text-1);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.modal-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid var(--vp-c-divider);
+  margin-bottom: 1.5rem;
+}
+
+.modal-desc {
+  font-size: 1rem;
+  color: var(--vp-c-text-2);
+  line-height: 1.8;
+  flex-grow: 1;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end; 
+  margin-top: 2rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 2rem; 
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  background-color: var(--vp-c-text-1); 
+  color: var(--vp-c-bg) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  opacity: 0.9;
+}
+
+.btn-primary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.modal-fade-enter-from,
+.modal-fade-leave-to {
+  opacity: 0;
+}
+
+/* =========================================
+   11. 首页 Hero 区域高级极简排版
+   ========================================= */
+.VPHero .main .name,
+.VPHero .main .name .clip {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: var(--vp-c-text-1) !important;
+  color: var(--vp-c-text-1) !important;
+  font-size: 3.5rem !important; 
+  font-weight: 800 !important;
+  letter-spacing: -1.5px !important;
+}
+
+.VPHero .main .text {
+  color: var(--vp-c-text-1) !important;
+  font-size: 4.5rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -2px !important;
+  line-height: 1.1 !important;
+  margin-top: -0.5rem !important; 
+}
+
+.VPHero .main {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+.VPHero .main .tagline {
+  color: var(--vp-c-text-2) !important;
+  font-size: 1.15rem !important;
+  font-weight: 400 !important;
+  letter-spacing: 1px !important; 
+  margin-top: 1.5rem !important;
+}
+
+/* =========================================
+   12. 移动端适配
+   ========================================= */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+  }
+  .news-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .modal-wrapper {
+    flex-direction: column;
+    height: auto;
+    max-height: 85vh;
+  }
+  .modal-left {
+    padding: 3rem 2rem 2rem 2rem;
+    min-height: 150px;
+  }
+  .modal-right {
+    padding: 1.5rem;
+  }
+  .modal-actions {
+    flex-direction: column;
+  }
+  .btn-primary {
+    text-align: center;
+    width: 100%;
+  }
+}
